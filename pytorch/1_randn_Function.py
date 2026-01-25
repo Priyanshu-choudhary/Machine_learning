@@ -1,7 +1,7 @@
 import torch
 
 # only gives decimals between 0 and 1
-matrix =torch.rand(10,10,3)
+matrix =torch.rand(10,10,3, device=CUDA)
 print(matrix)
 
 
